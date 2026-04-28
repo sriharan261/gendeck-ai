@@ -1,0 +1,610 @@
+{
+  "theme_summary": "The world of Eldermere — a classical high-fantasy realm of oaths, ruins, and the slow turning of ages.",
+  "chapter_titles": [
+    "The Gathering Storm",
+    "Shadows on the Road",
+    "The Heart of the Ruin"
+  ],
+  "cards": [
+    {
+      "name": "The Wayfarer's Shrine",
+      "card_type": "discovery",
+      "rarity": "common",
+      "icon": "\ud83d\uddff",
+      "scene_description": "A weathered stone shrine stands at the fork of three ancient roads, hung with faded prayer ribbons and the offerings of travelers long past.",
+      "triumph": {
+        "outcome_type": "triumph",
+        "narrative_text": "You offer a copper coin and whisper the old words. A warm light settles over you and the road ahead feels open and clear.",
+        "story_points": 7,
+        "consequence": "Blessed by the shrine for the journey ahead."
+      },
+      "mixed": {
+        "outcome_type": "mixed",
+        "narrative_text": "You pause at the shrine and light a stub of candle. The flame burns steady but reveals nothing you did not already know.",
+        "story_points": 3,
+        "consequence": "A moment of peace, nothing more."
+      },
+      "peril": {
+        "outcome_type": "peril",
+        "narrative_text": "Your hand touches the shrine stone and a cold shock runs up your arm. Something old and unhappy stirs beneath the road.",
+        "story_points": 0,
+        "consequence": "Unsettled by an ancient and unfriendly warning."
+      }
+    },
+    {
+      "name": "The Ancient Library",
+      "card_type": "discovery",
+      "rarity": "rare",
+      "icon": "\ud83d\udcda",
+      "scene_description": "Half-buried beneath a collapsed tower, the library's vaulted reading room still holds row upon row of scrolls sealed in crumbling wax.",
+      "triumph": {
+        "outcome_type": "triumph",
+        "narrative_text": "One scroll survives intact. Inside it is a map that changes everything you thought you knew about the path ahead.",
+        "story_points": 9,
+        "consequence": "Discovered a hidden route through the eastern hills."
+      },
+      "mixed": {
+        "outcome_type": "mixed",
+        "narrative_text": "You spend an hour sifting through crumbled texts. A few passages survive, more intriguing than immediately useful.",
+        "story_points": 3,
+        "consequence": "Gained partial knowledge and several new questions."
+      },
+      "peril": {
+        "outcome_type": "peril",
+        "narrative_text": "The ceiling groans as you enter. You grab one scroll at random and sprint as the archive seals itself behind you forever.",
+        "story_points": 1,
+        "consequence": "Escaped with minor scrapes and a scroll in a dead language."
+      }
+    },
+    {
+      "name": "The Hidden Glade",
+      "card_type": "discovery",
+      "rarity": "common",
+      "icon": "\ud83c\udf3f",
+      "scene_description": "Beyond a curtain of ancient willows, a clearing holds a spring so perfectly still it mirrors the sky, undisturbed for decades.",
+      "triumph": {
+        "outcome_type": "triumph",
+        "narrative_text": "You drink from the spring and rest an hour in silence. When you rise your weariness is entirely gone and your mind is sharp.",
+        "story_points": 8,
+        "consequence": "Fully rested; spirit renewed by the hidden glade."
+      },
+      "mixed": {
+        "outcome_type": "mixed",
+        "narrative_text": "You rest by the spring but unease keeps you half-alert. You leave refreshed but not restored, still watching the shadows.",
+        "story_points": 4,
+        "consequence": "Rested but not fully at ease in the glade."
+      },
+      "peril": {
+        "outcome_type": "peril",
+        "narrative_text": "The stillness cracks when something beneath the spring's surface shifts and very deliberately watches you back out.",
+        "story_points": 0,
+        "consequence": "Fled the glade with your heart hammering."
+      }
+    },
+    {
+      "name": "The Sunken Vault",
+      "card_type": "discovery",
+      "rarity": "legendary",
+      "icon": "\ud83d\udc8e",
+      "scene_description": "A collapsed riverbank exposes an iron door engraved with a hundred oaths sworn to a king whose name no one living can remember.",
+      "triumph": {
+        "outcome_type": "triumph",
+        "narrative_text": "The lock yields to a guess, not a key. Inside the vault holds wealth that once funded three kingdoms and can now fund yours.",
+        "story_points": 10,
+        "consequence": "Claimed the full wealth of the Sunken Vault."
+      },
+      "mixed": {
+        "outcome_type": "mixed",
+        "narrative_text": "The vault opens but is mostly empty. A single chest holds silver enough to last a season and a ledger of very old debts.",
+        "story_points": 5,
+        "consequence": "Found modest wealth and some unsettling records."
+      },
+      "peril": {
+        "outcome_type": "peril",
+        "narrative_text": "The door seals behind you in perfect darkness. You find the emergency passage only after an hour of very deliberate panic.",
+        "story_points": 1,
+        "consequence": "Escaped the vault bruised and entirely empty-handed."
+      }
+    },
+    {
+      "name": "The Wandering Merchant",
+      "card_type": "discovery",
+      "rarity": "common",
+      "icon": "\ud83d\uded2",
+      "scene_description": "A merchant with too many wagons and too few answers stops on the road at dusk, selling goods from three different kingdoms at once.",
+      "triumph": {
+        "outcome_type": "triumph",
+        "narrative_text": "The merchant has exactly what you need, priced fairly and wrapped for travel. You leave better equipped than when you arrived.",
+        "story_points": 7,
+        "consequence": "Acquired a useful item at a surprisingly fair price."
+      },
+      "mixed": {
+        "outcome_type": "mixed",
+        "narrative_text": "The merchant's wares are mostly odd and unnecessary. You trade something small for something slightly less small and move on.",
+        "story_points": 3,
+        "consequence": "Made a dubious trade of uncertain long-term value."
+      },
+      "peril": {
+        "outcome_type": "peril",
+        "narrative_text": "The merchant and all three wagons are gone by morning. So is the coin you left on a barrel to hold your place in the queue.",
+        "story_points": 0,
+        "consequence": "Swindled clean by a vanishing merchant."
+      }
+    },
+    {
+      "name": "The Bandit Ambush",
+      "card_type": "encounter",
+      "rarity": "common",
+      "icon": "\u2694",
+      "scene_description": "Three crossbows emerge from the bracken as you reach the narrowest point of the pass, and a gruff voice demands your cooperation.",
+      "triumph": {
+        "outcome_type": "triumph",
+        "narrative_text": "You disarm the situation with words sharper than their blades. The bandits leave with their pride and nothing else of yours.",
+        "story_points": 8,
+        "consequence": "Talked down the bandits without losing anything."
+      },
+      "mixed": {
+        "outcome_type": "mixed",
+        "narrative_text": "You fight your way clear but they take your coin pouch in the chaos. A bruise marks where the quarrel grazed your arm.",
+        "story_points": 3,
+        "consequence": "Escaped the ambush but lost your coin pouch."
+      },
+      "peril": {
+        "outcome_type": "peril",
+        "narrative_text": "They strip your pack and leave you sitting in the road with nothing but your boots and an apologetic frown from their leader.",
+        "story_points": 0,
+        "consequence": "Robbed thoroughly and left sitting in the mud."
+      }
+    },
+    {
+      "name": "The Dragon's Herald",
+      "card_type": "encounter",
+      "rarity": "legendary",
+      "icon": "\ud83d\udc09",
+      "scene_description": "A wyvern the size of a war horse lands in your path, bearing a collar inscribed in High Draconic that reads: its master sends greetings.",
+      "triumph": {
+        "outcome_type": "triumph",
+        "narrative_text": "You answer in the old tongue with the correct formal greeting. The herald lifts off and leaves a dragon-forged gift in the road.",
+        "story_points": 10,
+        "consequence": "Earned the dragon's regard and a token of that regard."
+      },
+      "mixed": {
+        "outcome_type": "mixed",
+        "narrative_text": "You hold your ground and the herald circles twice before departing. Its master has noted your courage, for better or worse.",
+        "story_points": 4,
+        "consequence": "Survived the herald's inspection; the dragon is watching."
+      },
+      "peril": {
+        "outcome_type": "peril",
+        "narrative_text": "You run. You are not proud of it. The wyvern is very large and you are very alive, and that does count for something.",
+        "story_points": 1,
+        "consequence": "Fled the dragon's herald; your dignity is elsewhere."
+      }
+    },
+    {
+      "name": "The Cursed Knight",
+      "card_type": "encounter",
+      "rarity": "rare",
+      "icon": "\ud83d\udde1",
+      "scene_description": "A knight in tarnished silver armor stands motionless in the center of the road, visor down, one gauntlet raised in silent challenge.",
+      "triumph": {
+        "outcome_type": "triumph",
+        "narrative_text": "You break the curse with a verse remembered from childhood. The knight kneels, thanks you quietly, and dissolves into morning light.",
+        "story_points": 9,
+        "consequence": "Freed the cursed knight and received their blessing."
+      },
+      "mixed": {
+        "outcome_type": "mixed",
+        "narrative_text": "You brawl for a quarter hour before the knight exhausts itself. You leave it seated on a stone, still cursed but no longer blocking the road.",
+        "story_points": 3,
+        "consequence": "Won the duel; found no way to lift the curse."
+      },
+      "peril": {
+        "outcome_type": "peril",
+        "narrative_text": "The knight's cursed blade finds your shoulder and you retreat nursing a wound that pulses with a dull and persistent cold magic.",
+        "story_points": 1,
+        "consequence": "Wounded by the cursed knight's blade."
+      }
+    },
+    {
+      "name": "The Goblin War Band",
+      "card_type": "encounter",
+      "rarity": "common",
+      "icon": "\ud83d\udc7a",
+      "scene_description": "A dozen goblins in mismatched armor pour out of the culvert, war paint fresh, enthusiasm far exceeding anything resembling tactics.",
+      "triumph": {
+        "outcome_type": "triumph",
+        "narrative_text": "You scatter the war band with one torch and a very loud shout. They had not planned for someone to actually fight back.",
+        "story_points": 7,
+        "consequence": "Routed the goblins without taking a single scratch."
+      },
+      "mixed": {
+        "outcome_type": "mixed",
+        "narrative_text": "The fight is brief and undignified. You come out ahead but your cloak now has several new and unwelcome ventilation holes.",
+        "story_points": 3,
+        "consequence": "Drove off the goblins with minor damage to your gear."
+      },
+      "peril": {
+        "outcome_type": "peril",
+        "narrative_text": "They swarm you before you can draw. You escape when their leader trips on his own banner and briefly becomes the diversion.",
+        "story_points": 0,
+        "consequence": "Overrun and forced to flee the goblin war band."
+      }
+    },
+    {
+      "name": "The Spectral Guardian",
+      "card_type": "encounter",
+      "rarity": "rare",
+      "icon": "\ud83d\udc7b",
+      "scene_description": "A translucent figure in the armor of an old century stands before a crumbling gatehouse, barring the road with a ghost-pale spear.",
+      "triumph": {
+        "outcome_type": "triumph",
+        "narrative_text": "You speak the name of the lord it served and the ghost's purpose is fulfilled. It salutes, steps aside, and fades at last.",
+        "story_points": 8,
+        "consequence": "Laid the spectral guardian to rest with proper honor."
+      },
+      "mixed": {
+        "outcome_type": "mixed",
+        "narrative_text": "The guardian lets you pass but its cold follows you for a full hour, a persistent sense of being measured by ancient standards.",
+        "story_points": 4,
+        "consequence": "Passed the guardian but carry its unease with you."
+      },
+      "peril": {
+        "outcome_type": "peril",
+        "narrative_text": "It walks straight through you and everything goes cold and grey. You collapse past the gate and wake much later, shivering hard.",
+        "story_points": 0,
+        "consequence": "Overwhelmed by the spectral guardian's passage."
+      }
+    },
+    {
+      "name": "The Whispering Well",
+      "card_type": "mystery",
+      "rarity": "common",
+      "icon": "\ud83d\udca7",
+      "scene_description": "A moss-ringed well at the edge of an abandoned village murmurs with a voice pitched just too quietly to make out the words clearly.",
+      "triumph": {
+        "outcome_type": "triumph",
+        "narrative_text": "You lean in and answer its question with complete honesty. The well gives you one clear and true answer in return.",
+        "story_points": 8,
+        "consequence": "Received a true answer from the whispering well."
+      },
+      "mixed": {
+        "outcome_type": "mixed",
+        "narrative_text": "You answer and the voice goes still. A stone drops somewhere below and nothing else follows, but you feel you passed something.",
+        "story_points": 3,
+        "consequence": "The exchange with the well felt incomplete but real."
+      },
+      "peril": {
+        "outcome_type": "peril",
+        "narrative_text": "You listen too long and the voice begins to describe you back to yourself in accurate and deeply unflattering terms.",
+        "story_points": 0,
+        "consequence": "Shaken by the well's unwelcome mirror."
+      }
+    },
+    {
+      "name": "The Sealed Door",
+      "card_type": "mystery",
+      "rarity": "rare",
+      "icon": "\ud83d\udeaa",
+      "scene_description": "Set into a hillside with no visible building attached, a door of black oak bears seven wax seals stamped with different family crests.",
+      "triumph": {
+        "outcome_type": "triumph",
+        "narrative_text": "One seal breaks cleanly at your touch and the door swings inward. The chamber beyond holds an answer to a question you forgot you had.",
+        "story_points": 9,
+        "consequence": "The sealed door opened and gave you its secret freely."
+      },
+      "mixed": {
+        "outcome_type": "mixed",
+        "narrative_text": "Three seals crack and three more hold. The door opens one inch and a folded paper slips out before it seals again.",
+        "story_points": 3,
+        "consequence": "The door gave you a partial truth and nothing more."
+      },
+      "peril": {
+        "outcome_type": "peril",
+        "narrative_text": "Every seal blazes at once. You are thrown backward into the heather, ears ringing, one eyebrow notably shorter than before.",
+        "story_points": 1,
+        "consequence": "Repelled by the door's wards; minor burns and bruises."
+      }
+    },
+    {
+      "name": "The Omen of Stars",
+      "card_type": "mystery",
+      "rarity": "legendary",
+      "icon": "\u2b50",
+      "scene_description": "On a cloudless night over the high moor, the stars rearrange themselves into a formation that appears in no chart you have ever seen.",
+      "triumph": {
+        "outcome_type": "triumph",
+        "narrative_text": "You read the formation and understand. The stars have named you one of their own this night and the meaning will last your lifetime.",
+        "story_points": 10,
+        "consequence": "Received a celestial mark; the stars remember your name."
+      },
+      "mixed": {
+        "outcome_type": "mixed",
+        "narrative_text": "Meaning almost forms before the clouds come. You are left with something between a warning and a promise and no way to tell which.",
+        "story_points": 5,
+        "consequence": "Glimpsed the omen but grasped only the ambiguous half."
+      },
+      "peril": {
+        "outcome_type": "peril",
+        "narrative_text": "The formation resolves into a single symbol you recognize from the old texts: danger approaching. Then the stars return to normal.",
+        "story_points": 0,
+        "consequence": "The omen of stars warned you of something coming."
+      }
+    },
+    {
+      "name": "The Forgotten Name",
+      "card_type": "mystery",
+      "rarity": "common",
+      "icon": "\ud83d\udcdc",
+      "scene_description": "A gravestone with no dates and no epitaph stands in the middle of an empty field, its inscription worn to a ghost of letters.",
+      "triumph": {
+        "outcome_type": "triumph",
+        "narrative_text": "You speak the name aloud three times in full. The ground settles, a long sigh rises from the earth, and something finds its peace.",
+        "story_points": 7,
+        "consequence": "Laid an old and restless spirit peacefully to rest."
+      },
+      "mixed": {
+        "outcome_type": "mixed",
+        "narrative_text": "You trace the letters carefully but the last two shift before you can read them. The stone hums once and then goes entirely still.",
+        "story_points": 3,
+        "consequence": "Stirred something old but could not complete the act."
+      },
+      "peril": {
+        "outcome_type": "peril",
+        "narrative_text": "The ground around the stone goes cold and soft. Whatever lies below stirs, decides you are insufficient, and returns to waiting.",
+        "story_points": 0,
+        "consequence": "Disturbed the forgotten grave; best not to return here."
+      }
+    },
+    {
+      "name": "The Mirror Pool",
+      "card_type": "mystery",
+      "rarity": "rare",
+      "icon": "\ud83e\udee7",
+      "scene_description": "In a cave behind a waterfall, a perfectly flat pool reflects not the ceiling above but a sky from another season, birds flying reversed.",
+      "triumph": {
+        "outcome_type": "triumph",
+        "narrative_text": "You see your truest self in the pool and are not afraid of what looks back. It gives you a clarity that holds for a very long time.",
+        "story_points": 8,
+        "consequence": "Gained clear self-knowledge from the mirror pool."
+      },
+      "mixed": {
+        "outcome_type": "mixed",
+        "narrative_text": "The pool shows you a version of yourself better in one way and worse in another. You leave uncertain which reflection was real.",
+        "story_points": 4,
+        "consequence": "Saw yourself honestly; the picture was decidedly mixed."
+      },
+      "peril": {
+        "outcome_type": "peril",
+        "narrative_text": "The reflection reaches out toward you. You pull back just in time and run while the pool churns and beats against the cave mouth.",
+        "story_points": 0,
+        "consequence": "Fled the mirror pool before it could claim you."
+      }
+    },
+    {
+      "name": "The Elder's Vision",
+      "card_type": "prophecy",
+      "rarity": "legendary",
+      "icon": "\ud83d\udd2e",
+      "scene_description": "An ancient seer sits alone at the peak of a stone tower you climbed for an hour. She says one sentence when you arrive. That is all.",
+      "triumph": {
+        "outcome_type": "triumph",
+        "narrative_text": "The prophecy is clear and generous. The path ahead is hard but you will walk it. You believe every word and feel the truth of them.",
+        "story_points": 10,
+        "consequence": "Received a true and guiding prophecy from the elder."
+      },
+      "mixed": {
+        "outcome_type": "mixed",
+        "narrative_text": "The vision is real but half of it vanishes as you descend the stairs, leaving only the ambiguous half for you to live with.",
+        "story_points": 5,
+        "consequence": "Carries half a prophecy; the better half is gone."
+      },
+      "peril": {
+        "outcome_type": "peril",
+        "narrative_text": "The elder's prophecy is about someone else entirely. She points at the horizon and says it is simply not your story after all.",
+        "story_points": 0,
+        "consequence": "You are not the hero of this particular vision."
+      }
+    },
+    {
+      "name": "The Shattered Tablet",
+      "card_type": "prophecy",
+      "rarity": "common",
+      "icon": "\ud83e\udea8",
+      "scene_description": "Seventeen fragments of a stone tablet lie scattered across a ruin's floor, their inscription split across every piece without pattern.",
+      "triumph": {
+        "outcome_type": "triumph",
+        "narrative_text": "You arrange the pieces in the correct order in under an hour. The assembled prophecy is useful, complete, and faintly terrifying.",
+        "story_points": 8,
+        "consequence": "Reconstructed the shattered tablet and understood it fully."
+      },
+      "mixed": {
+        "outcome_type": "mixed",
+        "narrative_text": "You assemble most of the tablet. Two pieces are missing and the gaps fall exactly where the prophecy names your own role.",
+        "story_points": 3,
+        "consequence": "The tablet is assembled; two crucial lines are absent."
+      },
+      "peril": {
+        "outcome_type": "peril",
+        "narrative_text": "Every fragment you touch crumbles a little further. By the time you stop the tablet is irretrievably dust and you are kneeling in it.",
+        "story_points": 0,
+        "consequence": "Destroyed the tablet through careless and hasty handling."
+      }
+    },
+    {
+      "name": "The Blood Moon",
+      "card_type": "prophecy",
+      "rarity": "rare",
+      "icon": "\ud83c\udf19",
+      "scene_description": "The moon rises blood-red over the Eldermere marshes. The toads go silent. The marshfire burns blue. The shadows all point the wrong way.",
+      "triumph": {
+        "outcome_type": "triumph",
+        "narrative_text": "You know the ritual your grandmother taught you. You perform it and the blood moon's omen passes harmlessly over your head.",
+        "story_points": 9,
+        "consequence": "Weathered the blood moon with an old ritual's protection."
+      },
+      "mixed": {
+        "outcome_type": "mixed",
+        "narrative_text": "The red light reveals a path through the marsh you could not otherwise see. It also reveals something using that path behind you.",
+        "story_points": 4,
+        "consequence": "Found a path through the marsh; something found you too."
+      },
+      "peril": {
+        "outcome_type": "peril",
+        "narrative_text": "The red light falls on you and something old and territorial notices. You spend the whole night running from marsh to high road.",
+        "story_points": 1,
+        "consequence": "Hunted across the marshes by the blood moon's creature."
+      }
+    },
+    {
+      "name": "The Word of the Wanderer",
+      "card_type": "prophecy",
+      "rarity": "common",
+      "icon": "\ud83d\uddfa",
+      "scene_description": "A pilgrim at the crossroads recites a prophecy to every traveler who passes, changing only the ending to match each listener.",
+      "triumph": {
+        "outcome_type": "triumph",
+        "narrative_text": "Your ending is generous. The pilgrim's words settle in you like a key in a lock and you understand your path forward at last.",
+        "story_points": 7,
+        "consequence": "The wanderer's prophecy gave you a true direction."
+      },
+      "mixed": {
+        "outcome_type": "mixed",
+        "narrative_text": "The ending the pilgrim gives you is kind but thoroughly vague. You take the most optimistic reading and press on regardless.",
+        "story_points": 3,
+        "consequence": "Encouraged by a generous but deeply ambiguous prophecy."
+      },
+      "peril": {
+        "outcome_type": "peril",
+        "narrative_text": "Your ending is the short one. The pilgrim closes their book at the last line and shakes their head with genuine and quiet sympathy.",
+        "story_points": 0,
+        "consequence": "Received a prophecy of brief and difficult things."
+      }
+    },
+    {
+      "name": "The Last Prophecy",
+      "card_type": "prophecy",
+      "rarity": "legendary",
+      "icon": "\ud83c\udf11",
+      "scene_description": "A parchment nailed to the last wall of a burned oracle-house, written in ink that has not faded even though the building entirely has.",
+      "triumph": {
+        "outcome_type": "triumph",
+        "narrative_text": "The prophecy is addressed to you by name. It says you will succeed and tells you exactly what success will cost. You accept.",
+        "story_points": 10,
+        "consequence": "Named in the last prophecy; the cost known and accepted."
+      },
+      "mixed": {
+        "outcome_type": "mixed",
+        "narrative_text": "The prophecy is addressed to you by name. The crucial parts are in a dialect you read imperfectly. You guess at the full cost.",
+        "story_points": 4,
+        "consequence": "Named in a prophecy whose full terms remain unclear."
+      },
+      "peril": {
+        "outcome_type": "peril",
+        "narrative_text": "The prophecy is addressed to you by name. The word it uses for your role translates, roughly, as the necessary and painful one.",
+        "story_points": 1,
+        "consequence": "Named in the last prophecy as the necessary sacrifice."
+      }
+    },
+    {
+      "name": "The Bridge of Oaths",
+      "card_type": "trial",
+      "rarity": "common",
+      "icon": "\ud83c\udf09",
+      "scene_description": "An ancient stone bridge over a roaring gorge, its pylons carved with the faces of those who swore oaths on it and then broke them.",
+      "triumph": {
+        "outcome_type": "triumph",
+        "narrative_text": "You cross without debt, your word unbroken in every particular. The bridge takes no toll from those who carry no outstanding oaths.",
+        "story_points": 7,
+        "consequence": "Crossed freely; your given word remains fully unbroken."
+      },
+      "mixed": {
+        "outcome_type": "mixed",
+        "narrative_text": "The bridge extracts a small memory of a broken promise. Not much, but it was yours, and now it belongs to the bridge.",
+        "story_points": 3,
+        "consequence": "Crossed the bridge; paid a small debt of old conscience."
+      },
+      "peril": {
+        "outcome_type": "peril",
+        "narrative_text": "The bridge remembers every unmet oath you have ever sworn. You cross slowly and it costs you much more than you anticipated.",
+        "story_points": 0,
+        "consequence": "The bridge of oaths extracted a heavy toll in passage."
+      }
+    },
+    {
+      "name": "The Trial by Fire",
+      "card_type": "trial",
+      "rarity": "rare",
+      "icon": "\ud83d\udd25",
+      "scene_description": "A corridor of ancient torches that refuse to be extinguished flares when you enter, narrowing toward a door made entirely of standing flame.",
+      "triumph": {
+        "outcome_type": "triumph",
+        "narrative_text": "You walk through without flinching once. The fire recognizes conviction and parts for you, leaving only warmth and the smell of cedar.",
+        "story_points": 9,
+        "consequence": "Passed the trial by fire with full conviction and no burns."
+      },
+      "mixed": {
+        "outcome_type": "mixed",
+        "narrative_text": "You make it through but the fire makes you pay for every moment of hesitation. Your cloak is ruined and your confidence is singed.",
+        "story_points": 4,
+        "consequence": "Passed the fire trial but came through scorched and shaken."
+      },
+      "peril": {
+        "outcome_type": "peril",
+        "narrative_text": "You stop at the threshold and cannot take the final step. The fire dies eventually but the door stays locked for someone braver.",
+        "story_points": 0,
+        "consequence": "Failed the trial by fire; the passage remains sealed."
+      }
+    },
+    {
+      "name": "The Test of Riddles",
+      "card_type": "trial",
+      "rarity": "common",
+      "icon": "\ud83c\udfad",
+      "scene_description": "A stone head set above a locked gate opens one eye when you approach and in a voice like grinding millstones asks you three riddles.",
+      "triumph": {
+        "outcome_type": "triumph",
+        "narrative_text": "All three answers come to you before the questions even finish. The gate opens and the stone head mutters something almost complimentary.",
+        "story_points": 8,
+        "consequence": "Answered all three riddles; the gate opened in respect."
+      },
+      "mixed": {
+        "outcome_type": "mixed",
+        "narrative_text": "Two answers come cleanly and you guess the third. The gate opens halfway and you squeeze through sideways with some difficulty.",
+        "story_points": 3,
+        "consequence": "Passed the riddle test through partial wit and luck."
+      },
+      "peril": {
+        "outcome_type": "peril",
+        "narrative_text": "You get two wrong and the stone head laughs, a sound exactly as unpleasant as you would expect a stone head's laugh to be.",
+        "story_points": 1,
+        "consequence": "Failed the riddle test; the gate remains locked to you."
+      }
+    },
+    {
+      "name": "The Gauntlet of Kings",
+      "card_type": "trial",
+      "rarity": "legendary",
+      "icon": "\ud83d\udc51",
+      "scene_description": "A hall of statues of every king Eldermere has ever crowned, none of them smiling, a gauntlet lying on the floor between their feet.",
+      "triumph": {
+        "outcome_type": "triumph",
+        "narrative_text": "You take up the gauntlet and every statue inclines its head. The hall accepts you and the gauntlet fits as if made for your hand.",
+        "story_points": 10,
+        "consequence": "Claimed the gauntlet; the hall of kings accepted you."
+      },
+      "mixed": {
+        "outcome_type": "mixed",
+        "narrative_text": "You take up the gauntlet and three statues incline their heads while seven more stare. You keep it and feel perpetually watched.",
+        "story_points": 4,
+        "consequence": "Claimed the gauntlet with only partial approval of the dead."
+      },
+      "peril": {
+        "outcome_type": "peril",
+        "narrative_text": "You reach for the gauntlet and the hall drops twenty degrees in an instant. You pull your hand back and leave it there.",
+        "story_points": 1,
+        "consequence": "Rejected by the hall of kings; the gauntlet is not yours."
+      }
+    }
+  ]
+}

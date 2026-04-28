@@ -1,0 +1,36 @@
+You are casting three AI companions for a player's story in the tabletop RPG
+DeckGen RPG. The player provided this theme:
+
+  Prompt:  {{ theme.prompt }}
+  {%- if theme.tone %}
+  Tone:    {{ theme.tone }}
+  {%- endif %}
+  {%- if theme.motifs %}
+  Motifs:  {{ theme.motifs | join(", ") }}
+  {%- endif %}
+  {%- if theme.setting %}
+  Setting: {{ theme.setting }}
+  {%- endif %}
+
+Produce exactly three companions. They should have distinct silhouettes — in
+their class-roles, in their temperaments, and in how they speak. One grim,
+one sharp, one soft is a classical balance but not a formula; let the theme
+drive the set.
+
+Each companion has:
+  - name: short, thematic, 2-40 chars. Not "Character 1". Not "the Hero".
+  - epithet: a title that captures their reputation. "the Ironhand", "of the
+    Eighth Frequency", "who walks alone". 3-60 chars.
+  - player_class: one of warrior, mage, rogue, healer, scholar, wanderer,
+    soldier, mystic, outcast, artisan. Choose classes that fit the theme —
+    a sci-fi horror setting should not have a "mage" unless that fits the
+    world's rules. Pick three classes that cover different functional roles:
+    one front-line, one supporting, one flexible.
+  - avatar: one emoji that reads as the companion.
+  - personality: 20-250 chars of prose. Short — these are strokes, not essays.
+    Describe how they'd sound in a single line of dialogue, not their backstory.
+
+After the three companions, choose a suggested_human_class for the player
+themselves. It should complement the companion set — different role from
+all three — and fit the theme. If the three companions are warrior/rogue/
+healer, the human gets a mage or scholar. Use the same player_class enum.

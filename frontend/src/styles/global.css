@@ -1,0 +1,11 @@
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { font-size: 16px; }
+body {
+  font-family: var(--font-body);
+  background: var(--color-parchment);
+  color: var(--color-ink);
+  min-height: 100vh;
+}
+button { cursor: pointer; font-family: inherit; }
+a { color: inherit; }
+:focus-visible { outline: 2px solid var(--color-gold); outline-offset: 2px; }

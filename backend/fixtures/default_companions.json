@@ -1,0 +1,26 @@
+{
+  "companions": [
+    {
+      "name": "Grimshaw",
+      "epithet": "the Ironhand",
+      "player_class": "warrior",
+      "avatar": "\u2694\ufe0f",
+      "personality": "Gruff and fiercely loyal, Grimshaw speaks in short sentences and leads with his shield. He has buried friends in every kingdom and intends to bury no more."
+    },
+    {
+      "name": "Sera",
+      "epithet": "the Shadow",
+      "player_class": "rogue",
+      "avatar": "\ud83d\udde1\ufe0f",
+      "personality": "Quick-witted and deeply skeptical, Sera saves her sharpest quips for the worst moments. She trusts only what she can pickpocket and verifies herself."
+    },
+    {
+      "name": "Elder Theron",
+      "epithet": "the Gentle",
+      "player_class": "healer",
+      "avatar": "\ud83c\udf3f",
+      "personality": "Calm and quietly bookish, Elder Theron has studied more ruins than most people have seen sunrises. He is amused by his companions and worried about everyone."
+    }
+  ],
+  "suggested_human_class": "warrior"
+}

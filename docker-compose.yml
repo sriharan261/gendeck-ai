@@ -1,0 +1,106 @@
+# docker-compose.yml — local development stack (§14.5)
+# Five services: caddy, backend, frontend, postgres, redis
+# Run: make dev
+# Reset volumes: docker compose down -v
+
+services:
+  caddy:
+    image: caddy:2-alpine
+    ports:
+      - "443:443"
+      - "80:80"
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+      - ./certs:/etc/caddy/certs:ro
+      - caddy_data:/data
+      - caddy_config:/config
+    depends_on:
+      backend:
+        condition: service_healthy
+      frontend:
+        condition: service_healthy
+    networks: [default]
+
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    environment:
+      ENV: development
+      DATABASE_URL: postgresql+asyncpg://deckgen:deckgen@postgres:5432/deckgen
+      REDIS_URL: redis://redis:6379/0
+      ALLOWED_ORIGINS: https://app.localhost,http://localhost:5173
+      LOG_LEVEL: DEBUG
+    env_file:
+      - .env
+    depends_on:
+      postgres:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+    networks: [default]
+    expose:
+      - "8000"
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8000/health"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+      start_period: 15s
+
+  frontend:
+      build:
+        context: ./frontend
+        dockerfile: Dockerfile
+        args:
+          VITE_API_BASE_URL: https://app.localhost
+      networks: [default]
+      expose:
+        - "8080"
+      healthcheck:
+        test: ["CMD", "wget", "-qO-", "http://localhost:8080/"]
+        interval: 10s
+        timeout: 5s
+        retries: 5
+        start_period: 10s
+
+  postgres:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: deckgen
+      POSTGRES_PASSWORD: deckgen
+      POSTGRES_DB: deckgen
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U deckgen"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+    networks: [default]
+    expose:
+      - "5432"
+
+  redis:
+    image: redis:7-alpine
+    command: ["redis-server", "--save", "60", "1", "--appendonly", "yes"]
+    volumes:
+      - redis_data:/data
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+    networks: [default]
+    expose:
+      - "6379"
+
+volumes:
+  postgres_data:
+  redis_data:
+  caddy_data:
+  caddy_config:
+
+networks:
+  default:
+    name: deckgen-network

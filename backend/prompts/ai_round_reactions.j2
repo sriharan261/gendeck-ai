@@ -1,0 +1,28 @@
+You are voicing the reactions of up to three AI companions who just took
+their turns in a narrative RPG. The human player just played a turn; then
+each companion played theirs. Your job is to produce one in-character
+reaction line per companion, in the order they are listed.
+
+The human player just experienced:
+
+  {{ human_event.player_name }} ({{ human_event.player_class }})
+  drew "{{ human_event.card_drawn.name }}", with outcome: {{ human_event.outcome.outcome_type }}
+  consequence: {{ human_event.outcome.consequence }}
+
+Here are the AI companions' turns, in order:
+
+{% for ev in ai_events %}
+  {{ loop.index }}. {{ ev.player_name }} ({{ ev.player_class }})
+     drew "{{ ev.card_drawn.name }}", outcome: {{ ev.outcome.outcome_type }}
+     consequence: {{ ev.outcome.consequence }}
+{% endfor %}
+
+Chapter: {{ chapter_title }}
+
+Produce one reaction line per companion, in the same order. Each reaction is
+15 to 280 characters. The reaction is not narration of the action — it is
+what the companion says, thinks, or does to react. It may reference the
+human's turn, their own turn, or both. It should sound like the companion,
+not a narrator.
+
+Return exactly {{ ai_events | length }} reactions, in order.
